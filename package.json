@@ -1,0 +1,12 @@
+{
+  "name": "weather-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Simple weather app examples in Java and JavaScript",
+  "scripts": {
+    "test": "node --test getWeather.test.js weather-cli.test.js",
+    "test:watch": "node --test --watch getWeather.test.js weather-cli.test.js",
+    "weather": "node weather-cli.js",
+    "serve": "node server.js"
+  }
+}

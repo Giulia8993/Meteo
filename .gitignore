@@ -1,0 +1,12 @@
+.env
+.env.local
+.DS_Store
+.idea/
+.vscode/
+.m2/
+*.log
+coverage/
+dist/
+node_modules/
+target/
+out/
